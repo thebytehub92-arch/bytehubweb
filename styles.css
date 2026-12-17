@@ -360,7 +360,7 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
   height:100%;
   min-height:0;
   border-radius:14px;
-  background-position:left 99.5%;
+  background-position:left 99.1%;
   background-size:320% auto;
 }
 .promo-stats,.promo-rating{height:100%;min-width:0}
@@ -385,10 +385,13 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
 @media(max-width:1250px){
   .promo-row{width:calc(100% - 36px);height:132px;margin:16px auto 24px;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
   .promo-rating{display:none}
-  .promo-laptop{min-height:132px}
+  .promo-laptop{min-height:132px;background-position:left 100%}
 }
 @media(max-width:680px){
   .promo-row{width:calc(100% - 32px);height:auto;margin:12px auto 22px;grid-template-columns:minmax(0,1fr);gap:12px}
-  .promo-laptop{height:145px;min-height:145px;background-size:320% auto}
+  .promo-laptop{height:145px;min-height:145px;background-size:380% auto;background-position:left 100%}
   .promo-rating{display:flex;min-height:110px;height:auto}
+}
+@media(min-width:1700px){
+  .promo-laptop{background-position:left 97.1%}
 }
