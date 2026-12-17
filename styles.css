@@ -246,3 +246,55 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
   .services-section .service-card{min-height:0;padding:20px}
   .services-section .service-card p{min-height:0}
 }
+
+/* Render the stats as live content instead of cropping them from the reference image. */
+.promo-stats{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  align-items:stretch;
+  min-width:0;
+  padding:10px 4px;
+  overflow:hidden;
+  border:1px solid #d7e3f4;
+  border-radius:15px;
+  background:#fff !important;
+  background-image:none !important;
+  box-shadow:0 3px 7px #08264f12;
+}
+.promo-stats>div{
+  height:auto;
+  min-width:0;
+  min-height:110px;
+  gap:5px;
+  padding:8px 6px;
+  border-right:1px solid #c9d8eb;
+  opacity:1 !important;
+  visibility:visible;
+}
+.promo-stats>div:last-child{border-right:0}
+.promo-stats .stat-icon{
+  display:grid;
+  place-items:center;
+  width:32px;
+  height:32px;
+  margin:0 0 2px;
+  color:#075cf5;
+}
+.promo-stats .stat-icon svg{
+  display:block;
+  width:30px;
+  height:30px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.promo-stats strong{font-size:22px;line-height:1.1}
+.promo-stats span{font-size:12px;line-height:1.25;white-space:normal}
+@media(max-width:680px){
+  .promo-stats{grid-template-columns:repeat(2,minmax(0,1fr));padding:6px}
+  .promo-stats>div{min-height:100px}
+  .promo-stats>div:nth-child(2){border-right:0}
+  .promo-stats>div:nth-child(-n+2){border-bottom:1px solid #c9d8eb}
+}
