@@ -150,3 +150,21 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
 .service-badge:before{width:14px;height:11px}
 .service-badge:after{left:15px;top:25px;width:9px;height:2px}
 @media(max-width:680px){.service-badge{top:154px;left:12px;width:44px;height:44px}}
+/* Keep the six source photo crops aligned at wide desktop widths */
+@media(min-width:681px){
+.product-art.service-photo{height:134px;margin:0 0 12px;background-size:600% 760%}
+.photo-repair{background-position:2.5% 67.9%}
+.photo-laptop{background-position:23% 67.9%}
+.photo-cctv{background-position:42.5% 67.9%}
+.photo-refurb{background-position:61.5% 67.9%}
+.photo-point{background-position:80.5% 67.9%}
+.photo-network{background-position:100% 67.9%}
+.service-badge{top:103px;left:12px;width:44px;height:44px}
+}
+/* Match the near-edge service and promo gutters on ultrawide layouts */
+@media(min-width:1700px){
+.products-section{padding-left:8px;padding-right:8px}
+.product-grid{gap:12px}
+.promo-row{width:calc(100% - 90px);margin:2px 90px 0 0}
+.promo-laptop{background-position:left 99.5%}
+}
