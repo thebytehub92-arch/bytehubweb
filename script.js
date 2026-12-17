@@ -25,12 +25,12 @@ const nav = document.querySelector(".nav");
 menuButton.addEventListener("click", () => {
   const isOpen = nav.classList.toggle("open");
   menuButton.setAttribute("aria-expanded", String(isOpen));
-  menuButton.textContent = isOpen ? "×" : "☰";
+  menuButton.textContent = isOpen ? "\u00D7" : "\u2630";
 });
 nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
   nav.classList.remove("open");
   menuButton.setAttribute("aria-expanded", "false");
-  menuButton.textContent = "☰";
+  menuButton.textContent = "\u2630";
 }));
 
 document.getElementById("enquiry-form").addEventListener("submit", event => {
