@@ -346,3 +346,49 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
   .about-logo-copy strong{font-size:24px}
   .about-logo-copy small{font-size:7px}
 }
+
+/* Keep the promo banner, statistics and rating card on one aligned row. */
+.promo-row{
+  width:min(calc(100% - 36px),1720px);
+  height:150px;
+  grid-template-columns:minmax(0,1.45fr) minmax(0,1.98fr) minmax(220px,.68fr);
+  align-items:stretch;
+  gap:16px;
+  margin:18px auto 26px;
+}
+.promo-laptop{
+  height:100%;
+  min-height:0;
+  border-radius:14px;
+  background-position:left 99.5%;
+  background-size:320% auto;
+}
+.promo-stats,.promo-rating{height:100%;min-width:0}
+.promo-rating{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:4px;
+  padding:12px 10px;
+  border:1px solid #d7e3f4;
+  border-radius:15px;
+  background:#f7faff !important;
+  background-image:none !important;
+  box-shadow:0 3px 7px #08264f12;
+}
+.promo-rating>*{opacity:1 !important}
+.promo-rating>strong{display:flex;align-items:center;justify-content:center;gap:8px;font-size:19px;line-height:1.2}
+.google-g{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0}
+.google-g svg{display:block;width:30px;height:30px}
+.rating-stars{font-size:23px;line-height:1.15;letter-spacing:1px}
+.promo-rating small{font-size:12px;line-height:1.3}
+@media(max-width:1250px){
+  .promo-row{width:calc(100% - 36px);height:132px;margin:16px auto 24px;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
+  .promo-rating{display:none}
+  .promo-laptop{min-height:132px}
+}
+@media(max-width:680px){
+  .promo-row{width:calc(100% - 32px);height:auto;margin:12px auto 22px;grid-template-columns:minmax(0,1fr);gap:12px}
+  .promo-laptop{height:145px;min-height:145px;background-size:320% auto}
+  .promo-rating{display:flex;min-height:110px;height:auto}
+}
