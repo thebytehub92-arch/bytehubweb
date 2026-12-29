@@ -70,3 +70,10 @@ document.getElementById("enquiry-form").addEventListener("submit", event => {
   ].join("\n");
   window.open(`${waBase}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
 });
+
+const offerToggle = document.querySelector(".offer-toggle");
+offerToggle.addEventListener("click", () => {
+  const paused = offerToggle.parentElement.classList.toggle("paused");
+  offerToggle.textContent = paused ? "▶" : "Ⅱ";
+  offerToggle.setAttribute("aria-label", paused ? "Resume scrolling offer" : "Pause scrolling offer");
+});

@@ -398,7 +398,6 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
 
 /* Service requests and compact navigation */
 #booking{scroll-margin-top:100px}
-.sunday{display:inline-block;margin:16px 0;color:#89f7ff;text-decoration:underline;text-underline-offset:4px;font-weight:700}
 .shop-qr{display:flex;align-items:center;gap:14px;margin-top:22px;font-weight:600}
 .shop-qr img{background:white;object-fit:contain}
 .contact-form,.contact-form label,.contact-form input,.contact-form select,.contact-copy{min-width:0;max-width:100%}
@@ -418,7 +417,6 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
   .hero-actions .button-whatsapp{grid-column:1/-1}
   .hero-visual{height:auto;min-height:0;aspect-ratio:2.68;background-size:185% auto;background-position:right 18%}
   .hero h1{font-size:clamp(32px,9.6vw,46px)}
-  .sunday{font-size:14px}
   .contact-form :is(input,select,textarea){font-size:16px;width:100%}
   .topbar-location{white-space:normal}
 }
@@ -434,3 +432,20 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
 .product-grid .product-card > a{margin-top:auto;align-self:center}
 .product-grid .product-card > h3{padding-left:0;margin-left:10px;margin-right:10px;margin-top:10px;text-align:left}
 .product-grid .product-card > a{align-self:flex-start;margin-left:10px}
+
+.offer-bar{display:flex;align-items:center;background:#ddf7ff;color:#063876;border-top:1px solid #c3e8ff}
+.offer-toggle{width:44px;height:44px;flex:none;color:inherit;background:transparent;border:0;font-size:16px;font-weight:bold;cursor:pointer}
+.sunday{display:flex;align-items:center;flex:1;min-width:0;overflow:hidden;color:inherit;font-size:clamp(13px,2.9vw,16px);font-weight:700;min-height:44px}
+.sunday span{position:relative;width:max-content;white-space:nowrap;left:50%;transform:translateX(-50%);animation:offer-slide clamp(7s, var(--travel,16s),24s) ease-in-out infinite alternate}
+@keyframes offer-slide{
+  from{left:10px;transform:translateX(0)}
+  to{left:calc(100% - 10px);transform:translateX(-100%)}
+}
+.sunday:is(:hover,:focus-visible) span,.offer-bar.paused span{animation-play-state:paused}
+.sunday:is(:hover,:focus-visible) span{text-decoration:underline}
+@media(max-width:900px){.offer-bar{--travel:8s}}
+@media(max-width:480px){.offer-bar{--travel:4s}}
+@media(prefers-reduced-motion:reduce){
+  .sunday span{animation:none}
+  .offer-toggle{display:none}
+}
