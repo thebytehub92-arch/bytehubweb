@@ -1,0 +1,11 @@
+.env*
+!.env.example
+*.sqlite*
+*.db
+*.pdf
+*.zip
+private*/
+uploads/
+reports/
+.vercel/
+node_modules/

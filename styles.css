@@ -395,3 +395,36 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
 @media(min-width:1700px){
   .promo-laptop{background-position:left 97.1%}
 }
+
+/* Service requests and compact navigation */
+#booking{scroll-margin-top:100px}
+.sunday{display:inline-block;margin:16px 0;color:#89f7ff;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.shop-qr{display:flex;align-items:center;gap:14px;margin-top:22px;font-weight:600}
+.shop-qr img{background:white;object-fit:contain}
+.contact-form,.contact-form label,.contact-form input,.contact-form select,.contact-copy{min-width:0;max-width:100%}
+.contact-detail{overflow-wrap:anywhere}
+@media(max-width:1250px){
+  .site-header{position:relative;z-index:30;justify-content:space-between}
+  .menu-toggle{display:block;color:#083a82;min-width:44px;min-height:44px}
+  .site-header .nav{display:none;position:absolute;inset:100% 0 auto;background:white;padding:12px 20px;max-height:70dvh;overflow:auto;box-shadow:0 12px 24px #00245230;flex-direction:column;align-items:stretch;gap:0}
+  .site-header .nav.open{display:flex}
+  .site-header .nav a{padding:13px;color:#102d54}
+  .site-header .nav .nav-cta{color:white;text-align:center}
+  .about-orbit{max-width:75%}
+}
+@media(max-width:680px){
+  .hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .hero-actions .button{padding:0 6px;font-size:13px;gap:6px}
+  .hero-actions .button-whatsapp{grid-column:1/-1}
+  .hero-visual{height:auto;min-height:0;aspect-ratio:2.68;background-size:185% auto;background-position:right 18%}
+  .hero h1{font-size:clamp(32px,9.6vw,46px)}
+  .sunday{font-size:14px}
+  .contact-form :is(input,select,textarea){font-size:16px;width:100%}
+  .topbar-location{white-space:normal}
+}
+@media(max-width:355px){
+  .hero-actions{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+  .floating-whatsapp{position:static;margin:12px auto}
+}

@@ -1,9 +1,9 @@
-// Update the business details below before publishing.
+
 const BUSINESS = {
   // WhatsApp number in international format, digits only.
-  whatsapp: "918297980935",
-  phoneDisplay: "+91 82979 80935",
-  addressDisplay: "View our shop on Google Maps",
+  whatsapp: "919704373473",
+  phoneDisplay: "+91 97043 73473",
+  addressDisplay: "HMT Swarnapuri Colony, Miyapur, Hyderabad",
   emailDisplay: "thebytehub92@gmail.com",
   mapsUrl: "https://share.google/Ygsno9RaHsUqVEpkr"
 };
@@ -33,6 +33,21 @@ nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
   menuButton.textContent = "\u2630";
 }));
 
+const visit = document.querySelector("#visit");
+const serviceField = document.querySelector("#customer-service");
+const sunday = "Free Sunday laptop health check";
+function validateVisit() {
+  visit.min = new Intl.DateTimeFormat("sv-SE", {timeZone:"Asia/Kolkata"}).format(new Date());
+  visit.setCustomValidity(serviceField.value === sunday && visit.value &&
+    visit.valueAsDate?.getUTCDay() !== 0 ? "Choose a Sunday for the free check." : "");
+}
+visit.addEventListener("input", validateVisit);
+serviceField.addEventListener("change", validateVisit);
+document.querySelector(".sunday").addEventListener("click", () => {
+  serviceField.value = sunday;
+  validateVisit();
+});
+validateVisit();
 document.getElementById("enquiry-form").addEventListener("submit", event => {
   event.preventDefault();
   if (!validWhatsApp) {
@@ -42,6 +57,16 @@ document.getElementById("enquiry-form").addEventListener("submit", event => {
   const name = document.getElementById("customer-name").value.trim();
   const service = document.getElementById("customer-service").value;
   const message = document.getElementById("customer-message").value.trim();
-  const text = `Hello TheBytehub,\n\nMy name is ${name}.\nI am enquiring about: ${service}.\n${message}`;
+  validateVisit();
+  if (!event.target.reportValidity()) return;
+  const device = document.querySelector("#device").value.trim();
+  const text = [
+    "TheByteHub service request",
+    "Name: " + name,
+    "Device: " + (device || "Unspecified"),
+    "Service: " + service,
+    "Preferred visit: " + (visit.value || "Please advise"),
+    "Notes: " + message
+  ].join("\n");
   window.open(`${waBase}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
 });
