@@ -428,3 +428,9 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
 @media(max-width:680px){
   .floating-whatsapp{position:static;margin:12px auto}
 }
+/* Keep service actions aligned even when descriptions wrap. */
+.products-section{padding-bottom:clamp(24px,3vw,48px)}
+.product-grid .product-card{display:flex;flex-direction:column;align-items:stretch;height:auto}
+.product-grid .product-card > a{margin-top:auto;align-self:center}
+.product-grid .product-card > h3{padding-left:0;margin-left:10px;margin-right:10px;margin-top:10px;text-align:left}
+.product-grid .product-card > a{align-self:flex-start;margin-left:10px}
