@@ -451,3 +451,23 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
 }
 .hero .browse-stock{display:inline-flex;align-items:center;gap:12px;color:#a1f2ff;font-size:16px;font-weight:700;min-height:44px;margin:5px 0}
 .browse-stock:hover{text-decoration:underline}
+
+/* Frame the computer-only portion of the original brand artwork. */
+.hero .hero-visual{width:min(100%,485px);height:auto;min-height:0;aspect-ratio:428/320;align-self:center;justify-self:center;margin:0;transform:none;background:url("brandingpage.png") 64.53% 17.05% / 358.88% auto no-repeat;border-radius:18px}
+.products-section .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1300px;margin:auto;gap:18px}
+.products-section .product-card .service-photo{height:auto;aspect-ratio:222/108;margin:0;background-size:691.89% auto;background-position-y:66.5%}
+.products-section .photo-repair{background-position-x:2.8%}
+.products-section .photo-laptop{background-position-x:22.85%}
+.products-section .photo-refurb{background-position-x:60.45%}
+.products-section .product-card h3{min-height:0;margin:14px 12px 8px}
+.products-section .product-card p{margin:0 12px 14px}
+.products-section .product-card a{margin-left:12px}
+#refurbished{scroll-margin-top:100px}
+@media(max-width:680px){
+  .products-section .product-grid{grid-template-columns:1fr}
+  .hero .hero-visual{margin-top:14px}
+}
+.hero .hero-visual{position:relative;container-type:inline-size}
+.hero .hero-visual .screen-tag{display:block;position:absolute;left:33%;top:54.9%;width:30%;height:5.3%;background:#02143c;color:#9be7ff;font:600 1.85cqw/1.9 Arial,sans-serif;text-align:center;border-radius:4px}
+.products-section .product-card .service-photo{aspect-ratio:222/102;background-position-y:66%}
+@media(min-width:1251px){.hero#home{height:auto;min-height:420px;padding-block:30px}}

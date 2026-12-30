@@ -77,3 +77,10 @@ offerToggle.addEventListener("click", () => {
   offerToggle.textContent = paused ? "▶" : "Ⅱ";
   offerToggle.setAttribute("aria-label", paused ? "Resume scrolling offer" : "Pause scrolling offer");
 });
+
+document.querySelectorAll("[data-request]").forEach(link => {
+  link.addEventListener("click", () => {
+    serviceField.value = link.dataset.request;
+    validateVisit();
+  });
+});
