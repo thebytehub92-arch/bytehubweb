@@ -454,7 +454,7 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
 
 /* Frame the computer-only portion of the original brand artwork. */
 .hero .hero-visual{width:min(100%,485px);height:auto;min-height:0;aspect-ratio:428/320;align-self:center;justify-self:center;margin:0;transform:none;background:url("brandingpage.png") 64.53% 17.05% / 358.88% auto no-repeat;border-radius:18px}
-.products-section .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1300px;margin:auto;gap:18px}
+.products-section .product-grid{grid-template-columns:repeat(5,minmax(0,1fr));max-width:1680px;margin:auto;gap:14px}
 .products-section .product-card .service-photo{height:auto;aspect-ratio:222/108;margin:0;background-size:691.89% auto;background-position-y:66.5%}
 .products-section .photo-repair{background-position-x:2.8%}
 .products-section .photo-laptop{background-position-x:22.85%}
@@ -471,4 +471,14 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
 .hero .hero-visual .screen-tag{display:block;visibility:visible;z-index:5;position:absolute;left:33%;top:60%;width:30%;height:5.3%;background:#02143c;color:#9be7ff;font:600 1.85cqw/1.9 Arial,sans-serif;text-align:center;border-radius:4px}
 .products-section .product-card .service-photo{aspect-ratio:222/102;background-position-y:66%}
 @media(min-width:1251px){.hero#home{height:auto;min-height:420px;padding-block:30px}}
-@media(min-width:901px){.services-section .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#services .service-image{display:block;width:100%;aspect-ratio:222/102;object-fit:cover}
+#services .product-card{overflow:hidden}
+#services .product-card h3{font-size:17px;line-height:1.25}
+#services .product-card p{font-size:14px;line-height:1.45}
+#services .product-card a{font-size:14px;min-height:40px}
+@media(min-width:681px) and (max-width:1140px){
+  #services .product-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  #services article{grid-column:span 2}
+  #services article:nth-child(4){grid-column:2/span 2}
+}
+@media(min-width:681px){#services .product-card h3{min-height:2.5em}}
