@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessory prices | TheByteHub Miyapur</title>
+<link rel="stylesheet" href="catalogue.css">
+<script defer src="products.js"></script>
+<script defer src="catalogue.js"></script>
+</head>
+<body>
+<header><div class="wrap"><a href="index.html" class="logo">The<b>ByteHub</b></a><a href="index.html">← Home</a></div></header>
+<main class="wrap">
+<div class="intro"><small>MIYAPUR STORE</small><h1>Accessories &amp; prices</h1>
+<p>Choose items to see your total. Confirm availability at the counter.</p></div>
+<div class="layout">
+<section aria-label="Product list">
+<div class="filters">
+<input type="search" id="search" aria-label="Search accessories" placeholder="Search products or brands">
+<select id="category" aria-label="Category"><option value="">All categories</option></select>
+</div>
+<p id="count" role="status"></p>
+<div id="items"></div>
+</section>
+<aside id="summary">
+<div class="line"><h2>Your selection</h2><button id="clear">Clear all</button></div>
+<div id="selected"></div>
+<div class="line total" aria-live="polite"><strong id="units">Total</strong><strong id="amount"></strong></div>
+<p>Pay at the counter. Please check the items and total with staff before paying.</p>
+<a href="#search">Back to products ↑</a>
+</aside></div></main>
+<a class="jump" href="#summary" hidden></a>
+</body></html>
