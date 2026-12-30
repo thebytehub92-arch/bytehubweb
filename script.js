@@ -78,6 +78,10 @@ offerToggle.addEventListener("click", () => {
   offerToggle.setAttribute("aria-label", paused ? "Resume scrolling offer" : "Pause scrolling offer");
 });
 
+// Remove a stock offer from the homepage when sold out. Its form option follows.
+document.querySelectorAll(".stock-offers [data-request]").forEach(link => {
+  serviceField.add(new Option(link.dataset.request, link.dataset.request));
+});
 document.querySelectorAll("[data-request]").forEach(link => {
   link.addEventListener("click", () => {
     serviceField.value = link.dataset.request;

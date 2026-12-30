@@ -482,3 +482,16 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
   #services article:nth-child(4){grid-column:2/span 2}
 }
 @media(min-width:681px){#services .product-card h3{min-height:2.5em}}
+.stock-offers{display:flex;flex-wrap:wrap;gap:14px;max-width:1680px;margin:16px auto 0}
+.stock-offers a{flex:1 1 430px;min-width:0;display:flex;align-items:center;gap:16px;padding:12px 18px 12px 12px;border:1px solid #d8e6fa;border-radius:12px;background:#f4f9ff;color:#34506e;font-size:14px;line-height:1.45}
+.stock-offers a::before{content:"";flex:0 0 116px;aspect-ratio:2;background:url("brandingpage.png") 41.7% 66% / 692% auto no-repeat;border-radius:7px}
+.stock-offers .stock-network::before{background-position-x:97.8%}
+.stock-offers strong{display:block;color:#092855;font-size:17px}
+.stock-offers b{margin-left:auto;color:#065ddc;font-size:22px}
+.stock-offers a:hover{border-color:#065ddc}
+@media(max-width:530px){
+  .stock-offers a{padding:10px;gap:10px;font-size:13px}
+  .stock-offers a::before{flex-basis:66px;aspect-ratio:1;background-size:1550% auto;background-position:42.4% 66%}
+  .stock-offers .stock-network::before{background-position-x:93%}
+  .stock-offers strong{font-size:15px}
+}
