@@ -471,3 +471,4 @@ body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink)}.topbar{min-height:
 .hero .hero-visual .screen-tag{display:block;visibility:visible;z-index:5;position:absolute;left:33%;top:60%;width:30%;height:5.3%;background:#02143c;color:#9be7ff;font:600 1.85cqw/1.9 Arial,sans-serif;text-align:center;border-radius:4px}
 .products-section .product-card .service-photo{aspect-ratio:222/102;background-position-y:66%}
 @media(min-width:1251px){.hero#home{height:auto;min-height:420px;padding-block:30px}}
+@media(min-width:901px){.services-section .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
